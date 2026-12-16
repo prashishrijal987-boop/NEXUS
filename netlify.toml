@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp README.md dist/index.html"
+  publish = "dist"
